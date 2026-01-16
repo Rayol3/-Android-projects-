@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Ejercicio2">
+
+    <EditText
+        android:id="@+id/nota1"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="13dp"
+        android:layout_marginTop="26dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="15dp"
+        android:hint="Nota 1"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/nota3"
+        app:layout_constraintEnd_toStartOf="@+id/nota2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/nota2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="26dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="15dp"
+        android:hint="Nota 2"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/nota4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/nota1"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/nota3"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="13dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="13dp"
+        android:hint="Nota 3"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/nota5"
+        app:layout_constraintEnd_toStartOf="@+id/nota4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/nota1" />
+
+    <EditText
+        android:id="@+id/nota4"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="13dp"
+        android:hint="Nota 4"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/nota6"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/nota3"
+        app:layout_constraintTop_toBottomOf="@+id/nota2" />
+
+    <EditText
+        android:id="@+id/nota5"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="13dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="15dp"
+        android:hint="Nota 5"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/nota7"
+        app:layout_constraintEnd_toStartOf="@+id/nota6"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/nota3" />
+
+    <EditText
+        android:id="@+id/nota6"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="15dp"
+        android:hint="Nota 6"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/nota8"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/nota5"
+        app:layout_constraintTop_toBottomOf="@+id/nota4" />
+
+    <EditText
+        android:id="@+id/nota8"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"
+        android:hint="Nota 8"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/nota10"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/nota7"
+        app:layout_constraintTop_toBottomOf="@+id/nota6" />
+
+    <EditText
+        android:id="@+id/nota7"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="13dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="12dp"
+        android:hint="Nota 7"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/nota9"
+        app:layout_constraintEnd_toStartOf="@+id/nota8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/nota5" />
+
+    <EditText
+        android:id="@+id/nota10"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="400dp"
+        android:hint="Nota 10"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/nota9"
+        app:layout_constraintTop_toBottomOf="@+id/nota8" />
+
+    <EditText
+        android:id="@+id/nota9"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="13dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="24dp"
+        android:hint="Nota 9"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/btnCalcular"
+        app:layout_constraintEnd_toStartOf="@+id/nota10"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/nota7" />
+
+    <Button
+        android:id="@+id/btnCalcular"
+        android:layout_width="237dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="29dp"
+        android:text="Calcular Promedio Geométrico"
+        app:layout_constraintBottom_toTopOf="@+id/tvResultado"
+        app:layout_constraintEnd_toEndOf="@+id/nota9"
+        app:layout_constraintStart_toEndOf="@+id/nota9"
+        app:layout_constraintTop_toBottomOf="@+id/nota9" />
+
+    <TextView
+        android:id="@+id/tvResultado"
+        android:layout_width="240dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="139dp"
+        android:gravity="center"
+        android:paddingTop="16dp"
+        android:text=""
+        android:textSize="18sp"
+        app:layout_constraintBottom_toTopOf="@+id/bttnRegresar2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnCalcular" />
+
+    <Button
+        android:id="@+id/bttnRegresar2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="52dp"
+        android:onClick="regresar2"
+        android:text="Regresar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvResultado" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="lista_asig">
+        <item>Fantasia</item>
+        <item>Comedia</item>
+        <item>Romance</item>
+        <item>Infantil</item>
+        <item>Terror</item>
+    </string-array>
+</resources>

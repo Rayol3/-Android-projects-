@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/editTxt_NFact"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="39dp"
+        android:layout_marginBottom="14dp"
+        android:ems="10"
+        android:hint="Ingrese numero de factura"
+        android:inputType="text"
+        app:layout_constraintBottom_toTopOf="@+id/editTxt_Fecha"
+        app:layout_constraintEnd_toEndOf="@+id/editTxt_Fecha"
+        app:layout_constraintStart_toStartOf="@+id/editTxt_Fecha"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/editTxt_Fecha"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="17dp"
+        android:ems="10"
+        android:hint="Ingrese fecha"
+        android:inputType="text"
+        app:layout_constraintBottom_toTopOf="@+id/editTxt_Vendedor"
+        app:layout_constraintEnd_toEndOf="@+id/editTxt_Vendedor"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@+id/editTxt_Vendedor"
+        app:layout_constraintTop_toBottomOf="@+id/editTxt_NFact" />
+
+    <EditText
+        android:id="@+id/editTxt_Vendedor"
+        android:layout_width="320dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginBottom="21dp"
+        android:ems="10"
+        android:hint="Ingrese vendedor"
+        android:inputType="text"
+        app:layout_constraintBottom_toTopOf="@+id/editTxt_Monto"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editTxt_Fecha" />
+
+    <EditText
+        android:id="@+id/editTxt_Monto"
+        android:layout_width="320dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginBottom="52dp"
+        android:ems="10"
+        android:hint="Ingrese monto"
+        android:inputType="text"
+        app:layout_constraintBottom_toTopOf="@+id/bttnBuscar"
+        app:layout_constraintStart_toStartOf="@+id/editTxt_Vendedor"
+        app:layout_constraintTop_toBottomOf="@+id/editTxt_Vendedor" />
+
+    <Button
+        android:id="@+id/bttnAgregar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="21dp"
+        android:onClick="Agregar"
+        android:text="Agregar Factura"
+        app:layout_constraintBaseline_toBaselineOf="@+id/bttnBuscar"
+        app:layout_constraintEnd_toStartOf="@+id/bttnBuscar"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/bttnBuscar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="21dp"
+        android:layout_marginBottom="15dp"
+        android:onClick="Buscar"
+        android:text="Buscar Factura"
+        app:layout_constraintBottom_toTopOf="@+id/bttnMod"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/bttnAgregar"
+        app:layout_constraintTop_toBottomOf="@+id/editTxt_Monto" />
+
+    <Button
+        android:id="@+id/bttnEliminar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="21dp"
+        android:onClick="Eliminar"
+        android:text="Eliminar Factura"
+        app:layout_constraintBaseline_toBaselineOf="@+id/bttnMod"
+        app:layout_constraintEnd_toStartOf="@+id/bttnMod"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/bttnMod"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="3dp"
+        android:layout_marginBottom="278dp"
+        android:onClick="Modificar"
+        android:text="Modificar Factura"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/bttnEliminar"
+        app:layout_constraintTop_toBottomOf="@+id/bttnBuscar" />
+</androidx.constraintlayout.widget.ConstraintLayout>

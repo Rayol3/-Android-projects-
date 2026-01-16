@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "760155790813",
+    "firebase_url": "https://jproj-crudfirebase31-07-2024-default-rtdb.firebaseio.com",
+    "project_id": "jproj-crudfirebase31-07-2024",
+    "storage_bucket": "jproj-crudfirebase31-07-2024.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760155790813:android:ab08da83511fb74351ea34",
+        "android_client_info": {
+          "package_name": "com.kalfer.jproj_crudfirebase31_07_2024"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBG6qPWY7cSRNFY9u_AH7rPEezL7uTYwp0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760155790813:android:baa7d41071952f4751ea34",
+        "android_client_info": {
+          "package_name": "com.kalfer.jproj_librosfirebase02_08_2024"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBG6qPWY7cSRNFY9u_AH7rPEezL7uTYwp0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

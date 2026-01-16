@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/editTextCodigo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="19dp"
+        android:ems="10"
+        android:hint="Ingrese el Codigo"
+        android:inputType="text"
+        android:minHeight="48dp"
+        app:layout_constraintBottom_toTopOf="@+id/editTextTitulo"
+        app:layout_constraintEnd_toEndOf="@+id/editTextTitulo"
+        app:layout_constraintStart_toStartOf="@+id/editTextTitulo"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/editTextTitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:ems="10"
+        android:inputType="text"
+        android:minHeight="48dp"
+        android:hint="Ingrese el Titulo"
+        app:layout_constraintBottom_toTopOf="@+id/editTextAutor"
+        app:layout_constraintEnd_toEndOf="@+id/editTextAutor"
+        app:layout_constraintStart_toStartOf="@+id/editTextAutor"
+        app:layout_constraintTop_toBottomOf="@+id/editTextCodigo" />
+
+    <EditText
+        android:id="@+id/editTextAutor"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="1dp"
+        android:layout_marginBottom="15dp"
+        android:ems="10"
+        android:inputType="text"
+        android:minHeight="48dp"
+        android:hint="Ingrese el Autor"
+        app:layout_constraintBottom_toTopOf="@+id/editTextEditorial"
+        app:layout_constraintEnd_toEndOf="@+id/editTextEditorial"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editTextTitulo" />
+
+    <EditText
+        android:id="@+id/editTextEditorial"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:ems="10"
+        android:inputType="text"
+        android:minHeight="48dp"
+        android:hint="Ingrese el Editorial"
+        app:layout_constraintBottom_toTopOf="@+id/editTextPublicacion"
+        app:layout_constraintEnd_toEndOf="@+id/editTextPublicacion"
+        app:layout_constraintStart_toStartOf="@+id/editTextPublicacion"
+        app:layout_constraintTop_toBottomOf="@+id/editTextAutor" />
+
+    <EditText
+        android:id="@+id/editTextPublicacion"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="25dp"
+        android:ems="10"
+        android:inputType="text"
+        android:minHeight="48dp"
+        android:hint="Ingrese el Publicacion"
+        app:layout_constraintBottom_toTopOf="@+id/spinnerAsig"
+        app:layout_constraintEnd_toEndOf="@+id/spinnerAsig"
+        app:layout_constraintStart_toStartOf="@+id/spinnerAsig"
+        app:layout_constraintTop_toBottomOf="@+id/editTextEditorial" />
+
+    <Spinner
+        android:id="@+id/spinnerAsig"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="17dp"
+        android:layout_marginEnd="1dp"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintBottom_toTopOf="@+id/bttnAgregar"
+        app:layout_constraintEnd_toEndOf="@+id/bttnAgregar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editTextPublicacion"
+        android:entries="@array/lista_asig"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <Button
+        android:id="@+id/bttnAgregar"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="18dp"
+        android:layout_marginBottom="293dp"
+        android:onClick="agregar"
+        android:text="Agregar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/spinnerAsig" />
+
+    <Button
+        android:id="@+id/bttnModificar"
+        android:layout_width="348dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="11dp"
+        android:layout_marginEnd="43dp"
+        android:onClick="modificar"
+        android:text="Modificar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/bttnAgregar" />
+
+    <Button
+        android:id="@+id/bttnEliminar"
+        android:layout_width="348dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="43dp"
+        android:onClick="eliminar"
+        android:text="Eliminar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/bttnModificar" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
