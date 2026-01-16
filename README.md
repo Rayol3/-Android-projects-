@@ -1,4 +1,4 @@
-# Ponce Robles Kaled - Android Projects Repository
+# Android Projects Repository
 
 This repository contains a collection of Android projects and exercises.
 
@@ -6,15 +6,15 @@ This repository contains a collection of Android projects and exercises.
 
 The following projects are included in this repository:
 
-- **Maps Application**: `jProj_Pon ceRoblesKaledMaps`
-- **XML Analyzer**: `jProj_PonceRoblesKaled - AnalizadorXML`
-- **Facturas (ArrayList)**: `jProj_PonceRoblesKaledArrayListFacturas`
-- **Drawn Columns**: `jProj_PonceRoblesKaledDrawnColumns`
-- **ListView Table Exercise**: `jProj_PonceRoblesKaledEjerListViewTable`
-- **Proposed Exercises**: `jProj_PonceRoblesKaledEjerciciosPropuestos`
-- **Firebase Books (02/08/2024)**: `jProj_PonceRoblesKaledLibrosFireBase02_08_2024`
-- **Login Application**: `jProj_PonceRoblesKaledLogin`
-- **SQLite Guide**: `jProj_PonceRoblesKaledSqlLiteGuia`
+- **Maps Application**: `jProj_Maps`
+- **XML Analyzer**: `jProj_AnalizadorXML`
+- **Facturas (ArrayList)**: `jProj_ArrayListFacturas`
+- **Drawn Columns**: `jProj_DrawnColumns`
+- **ListView Table Exercise**: `jProj_EjerListViewTable`
+- **Proposed Exercises**: `jProj_EjerciciosPropuestos`
+- **Firebase Books (02/08/2024)**: `jProj_LibrosFireBase02_08_2024`
+- **Login Application**: `jProj_Login`
+- **SQLite Guide**: `jProj_SqlLiteGuia`
 
 ## Description
 
